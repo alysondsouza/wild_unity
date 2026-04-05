@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>10</LangVersion>
+    <Nullable>disable</Nullable>
+    <NoWarn>CS8632</NoWarn>
+  </PropertyGroup>
+</Project>
